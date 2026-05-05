@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Project specific
+temp_pdfs/
+daily_extractions.json
+morning_digest.md
